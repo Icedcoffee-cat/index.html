@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LocalPDF · Unlimited Browser-Local PDF Toolkit</title>
+  <title>LocalPDF · Free Unlimited Browser-Local PDF Merger, Splitter &amp; Image Converter</title>
+  <meta name="description" content="Merge, split, rotate, delete pages, and convert JPG/PNG/WebP images to PDF 100% locally in your browser. No file upload, no limits, no watermarks." />
+  <meta name="keywords" content="PDF 합치기, PDF 분할, 이미지 PDF 변환, merge PDF free, split PDF, no upload PDF, PDF結合, PDF分割, 合併PDF, 分割PDF" />
+  <meta property="og:title" content="LocalPDF · Free Unlimited Browser-Local PDF Toolkit" />
+  <meta property="og:description" content="100% browser-local PDF tools with zero server upload and no daily limits." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -45,7 +50,7 @@
     </div>
   </header>
 
-  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 space-y-5">
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 space-y-6">
     <nav class="grid grid-cols-2 sm:grid-cols-4 gap-2" aria-label="PDF Tools">
       <button type="button" data-tab="merge" class="tab-btn flex items-center justify-center gap-2 px-3 py-3 rounded-xl border text-sm font-semibold transition bg-indigo-600 text-white border-indigo-600 shadow-sm">
         <i data-lucide="layers" class="w-4 h-4"></i>
@@ -219,20 +224,74 @@
         <p class="text-slate-500 leading-relaxed" data-i18n="feat3Desc">Chrome, Safari, Edge 등 최신 브라우저만 있으면 설치 없이 즉시 사용할 수 있습니다.</p>
       </div>
     </section>
+
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-5">
+      <div>
+        <h2 class="text-base font-bold text-slate-900 mb-2" data-i18n="guideTitle">LocalPDF 사용 가이드</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-600 leading-relaxed">
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="font-bold text-slate-800 mb-1" data-i18n="g1Title">1. 여러 PDF 하나로 합치기</div>
+            <p data-i18n="g1Desc">계약서, 이력서, 영수증 PDF 여러 개를 올린 뒤 ▲/▼ 버튼으로 순서를 맞추면 즉시 하나의 파일로 병합됩니다.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="font-bold text-slate-800 mb-1" data-i18n="g2Title">2. 필요한 페이지만 추출·분할</div>
+            <p data-i18n="g2Desc">1-3, 5처럼 페이지 범위를 입력해 원하는 페이지만 뽑거나, 모든 페이지를 1장씩 개별 PDF로 나눌 수 있습니다.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="font-bold text-slate-800 mb-1" data-i18n="g3Title">3. 기울어진 페이지 회전·삭제</div>
+            <p data-i18n="g3Desc">스캔 방향이 잘못된 페이지를 +90°씩 바로 세우고, 빈 페이지나 불필요한 페이지는 제외하고 저장하세요.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="font-bold text-slate-800 mb-1" data-i18n="g4Title">4. 사진·스캔 이미지 PDF 변환</div>
+            <p data-i18n="g4Desc">JPG, PNG, WebP 이미지를 A4 세로·가로 또는 원본 비율로 깔끔하게 맞춰 한 번에 PDF로 변환합니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-100 pt-4">
+        <h2 class="text-base font-bold text-slate-900 mb-3" data-i18n="faqTitle">자주 묻는 질문 (FAQ)</h2>
+        <div class="space-y-3 text-xs">
+          <div>
+            <h3 class="font-bold text-slate-800" data-i18n="q1">Q. 정말 파일이 서버로 업로드되지 않나요?</h3>
+            <p class="text-slate-600 mt-0.5 leading-relaxed" data-i18n="a1">네. 모든 PDF 연산은 사용자의 브라우저 내부(JavaScript pdf-lib)에서만 실행되므로 민감한 계약서, 신분증 사본, 학업 자료도 외부로 전송되지 않습니다.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-800" data-i18n="q2">Q. 하루 사용 횟수나 파일 용량 제한이 있나요?</h3>
+            <p class="text-slate-600 mt-0.5 leading-relaxed" data-i18n="a2">별도 서버 비용이 들지 않는 로컬 처리 방식이라 일일 횟수 제한이나 유료 결제 유도, 워터마크가 전혀 없습니다.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-800" data-i18n="q3">Q. 암호가 걸린 PDF도 편집할 수 있나요?</h3>
+            <p class="text-slate-600 mt-0.5 leading-relaxed" data-i18n="a3">보안상 열기 암호가 설정된 PDF는 브라우저에서 해독할 수 없습니다. 암호를 해제한 PDF 파일을 사용해 주세요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="bg-white border-t border-slate-200 mt-8">
+    <div class="max-w-5xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
+      <div>© 2026 LocalPDF · <span data-i18n="footerTag">100% Client-Side PDF Utility</span></div>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" data-policy="about" class="policy-btn hover:text-indigo-600 transition" data-i18n="footAbout">서비스 소개</button>
+        <button type="button" data-policy="privacy" class="policy-btn hover:text-indigo-600 transition" data-i18n="footPrivacy">개인정보처리방침</button>
+        <button type="button" data-policy="terms" class="policy-btn hover:text-indigo-600 transition" data-i18n="footTerms">이용약관</button>
+        <button type="button" data-policy="contact" class="policy-btn hover:text-indigo-600 transition" data-i18n="footContact">문의하기</button>
+      </div>
+    </div>
+  </footer>
 
   <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-lg transition"></div>
 
   <div id="privacyModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-5 space-y-3 shadow-xl border border-slate-200">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 space-y-3 shadow-xl border border-slate-200">
       <div class="flex items-center justify-between">
-        <h3 class="text-base font-bold text-slate-900" data-i18n="modalTitle">개인정보 보호 및 서비스 안내</h3>
+        <h3 id="modalHeading" class="text-base font-bold text-slate-900">개인정보 보호 및 서비스 안내</h3>
         <button id="closeModalBtn" type="button" class="text-slate-400 hover:text-slate-700 p-1">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="modalBody">
-        LocalPDF는 사용자가 업로드한 PDF 및 이미지 파일을 서버로 전송하거나 저장하지 않습니다. 모든 처리는 브라우저 내 JavaScript(pdf-lib)를 통해 로컬에서 즉시 수행되며, 페이지를 닫으면 메모리에서 완전히 사라집니다.
+      <p id="modalContent" class="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
+        LocalPDF는 사용자가 업로드한 PDF 및 이미지 파일을 서버로 전송하거나 저장하지 않습니다.
       </p>
       <div class="pt-2 flex justify-end">
         <button id="closeModalOkBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700" data-i18n="modalClose">확인</button>
@@ -248,6 +307,7 @@
 
     const I18N = {
       ko: {
+        docTitle: 'LocalPDF · 무료 무제한 PDF 합치기·분할·이미지 변환',
         appTitle: 'LocalPDF · 무제한 PDF 도구',
         appSubtitle: '100% 브라우저 로컬 처리 · 서버 업로드 없음 · 용량/횟수 무제한',
         privacyBtn: '개인정보·안내',
@@ -289,9 +349,36 @@
         feat2Desc: '로그인이나 유료 구독 없이 필요한 만큼 바로 작업하고 워터마크 없는 깔끔한 PDF를 저장하세요.',
         feat3Title: '모바일·PC 완벽 지원',
         feat3Desc: 'Chrome, Safari, Edge 등 최신 브라우저만 있으면 설치 없이 즉시 사용할 수 있습니다.',
-        modalTitle: '개인정보 보호 및 서비스 안내',
-        modalBody: 'LocalPDF는 사용자가 업로드한 PDF 및 이미지 파일을 서버로 전송하거나 저장하지 않습니다. 모든 처리는 브라우저 내 JavaScript(pdf-lib)를 통해 로컬에서 즉시 수행되며, 페이지를 닫으면 메모리에서 완전히 사라집니다.',
+        guideTitle: 'LocalPDF 사용 가이드',
+        g1Title: '1. 여러 PDF 하나로 합치기',
+        g1Desc: '계약서, 이력서, 영수증 PDF 여러 개를 올린 뒤 ▲/▼ 버튼으로 순서를 맞추면 즉시 하나의 파일로 병합됩니다.',
+        g2Title: '2. 필요한 페이지만 추출·분할',
+        g2Desc: '1-3, 5처럼 페이지 범위를 입력해 원하는 페이지만 뽑거나, 모든 페이지를 1장씩 개별 PDF로 나눌 수 있습니다.',
+        g3Title: '3. 기울어진 페이지 회전·삭제',
+        g3Desc: '스캔 방향이 잘못된 페이지를 +90°씩 바로 세우고, 빈 페이지나 불필요한 페이지는 제외하고 저장하세요.',
+        g4Title: '4. 사진·스캔 이미지 PDF 변환',
+        g4Desc: 'JPG, PNG, WebP 이미지를 A4 세로·가로 또는 원본 비율로 깔끔하게 맞춰 한 번에 PDF로 변환합니다.',
+        faqTitle: '자주 묻는 질문 (FAQ)',
+        q1: 'Q. 정말 파일이 서버로 업로드되지 않나요?',
+        a1: '네. 모든 PDF 연산은 사용자의 브라우저 내부(JavaScript pdf-lib)에서만 실행되므로 민감한 계약서, 신분증 사본, 학업 자료도 외부로 전송되지 않습니다.',
+        q2: 'Q. 하루 사용 횟수나 파일 용량 제한이 있나요?',
+        a2: '별도 서버 비용이 들지 않는 로컬 처리 방식이라 일일 횟수 제한이나 유료 결제 유도, 워터마크가 전혀 없습니다.',
+        q3: 'Q. 암호가 걸린 PDF도 편집할 수 있나요?',
+        a3: '보안상 열기 암호가 설정된 PDF는 브라우저에서 해독할 수 없습니다. 암호를 해제한 PDF 파일을 사용해 주세요.',
+        footerTag: '100% 브라우저 로컬 PDF 유틸리티',
+        footAbout: '서비스 소개',
+        footPrivacy: '개인정보처리방침',
+        footTerms: '이용약관',
+        footContact: '문의하기',
         modalClose: '확인',
+        policyAboutTitle: '서비스 소개 (About LocalPDF)',
+        policyAboutBody: 'LocalPDF는 누구나 회원가입이나 설치 없이 브라우저에서 안전하게 PDF를 합치고, 나누고, 회전하고, 이미지로 변환할 수 있도록 만든 무료 웹 유틸리티입니다.',
+        policyPrivacyTitle: '개인정보처리방침 (Privacy Policy)',
+        policyPrivacyBody: '1. 파일 미수집 원칙: 사용자가 선택한 모든 PDF 및 이미지 파일은 서버로 전송·저장되지 않으며 기기 내 메모리에서만 처리됩니다.\n2. 쿠키 및 광고: 향후 서비스 운영을 위해 Google AdSense 등 제3자 광고 쿠키가 사용될 수 있으며, 브라우저 설정에서 쿠키를 거부할 수 있습니다.',
+        policyTermsTitle: '이용약관 (Terms of Use)',
+        policyTermsBody: '본 도구는 무료로 제공되며, 사용자는 합법적인 범위 내에서 본인의 문서를 편집해야 합니다. 로컬 기기 환경이나 손상된 PDF 파일로 인한 결과물은 다운로드 후 직접 확인해 주시기 바랍니다.',
+        policyContactTitle: '문의하기 (Contact)',
+        policyContactBody: '서비스 개선 제안이나 오류 제보는 GitHub 저장소(Icedcoffee-cat)의 Issues 페이지를 통해 언제든 남겨주실 수 있습니다.',
         filesUnit: '개 파일',
         pagesUnit: '페이지',
         imagesUnit: '장',
@@ -305,6 +392,7 @@
         toastKeepOne: '최소 1페이지 이상 남아 있어야 저장할 수 있습니다.'
       },
       en: {
+        docTitle: 'LocalPDF · Free Unlimited Browser-Local PDF Merger & Splitter',
         appTitle: 'LocalPDF · Unlimited PDF Toolkit',
         appSubtitle: '100% Browser-Local Processing · Zero Server Upload · No Limits',
         privacyBtn: 'Privacy & Info',
@@ -346,9 +434,36 @@
         feat2Desc: 'No sign-up, no paywall, and no watermarks. Process as many documents as you need.',
         feat3Title: 'Works Anywhere',
         feat3Desc: 'Runs smoothly on desktop and mobile browsers without installing software.',
-        modalTitle: 'Privacy & Service Information',
-        modalBody: 'LocalPDF never uploads or stores your PDFs or images on any server. Every operation runs locally inside your browser using JavaScript (pdf-lib) and clears when you close the tab.',
+        guideTitle: 'How to Use LocalPDF',
+        g1Title: '1. Merge Multiple PDFs',
+        g1Desc: 'Upload contracts, resumes, or receipts, arrange the order with ▲/▼ buttons, and combine into one PDF.',
+        g2Title: '2. Extract or Split Pages',
+        g2Desc: 'Enter ranges like 1-3, 5 to extract specific pages or split every page into separate PDF files.',
+        g3Title: '3. Rotate & Remove Pages',
+        g3Desc: 'Fix sideways scans in 90° increments and exclude blank or unwanted pages before exporting.',
+        g4Title: '4. Convert Images to PDF',
+        g4Desc: 'Turn JPG, PNG, or WebP photos into A4 Portrait, A4 Landscape, or original-size PDF documents.',
+        faqTitle: 'Frequently Asked Questions',
+        q1: 'Q. Are my files really never uploaded to a server?',
+        a1: 'Yes. Every PDF action runs locally inside your browser using JavaScript (pdf-lib), keeping confidential documents strictly on your device.',
+        q2: 'Q. Are there any daily usage or file count limits?',
+        a2: 'No. Because processing happens on your own device, there are no paywalls, watermarks, or daily limits.',
+        q3: 'Q. Can I edit password-protected PDFs?',
+        a3: 'Encrypted PDFs cannot be unlocked automatically in the browser. Please remove the password before uploading.',
+        footerTag: '100% Client-Side PDF Utility',
+        footAbout: 'About',
+        footPrivacy: 'Privacy Policy',
+        footTerms: 'Terms of Use',
+        footContact: 'Contact',
         modalClose: 'Got it',
+        policyAboutTitle: 'About LocalPDF',
+        policyAboutBody: 'LocalPDF is a free, privacy-first browser utility designed to merge, split, rotate, and convert PDFs without uploading files to external servers.',
+        policyPrivacyTitle: 'Privacy Policy',
+        policyPrivacyBody: '1. Zero File Collection: All PDF and image files remain in your browser memory and are never transmitted to or stored on any server.\n2. Cookies & Ads: Third-party advertising services such as Google AdSense may use cookies to serve relevant ads. You can manage cookie preferences in your browser.',
+        policyTermsTitle: 'Terms of Use',
+        policyTermsBody: 'LocalPDF is provided free of charge for lawful personal and business document workflows. Always review exported PDFs after downloading.',
+        policyContactTitle: 'Contact',
+        policyContactBody: 'For bug reports or feature requests, please open an issue on the GitHub repository (Icedcoffee-cat).',
         filesUnit: 'files',
         pagesUnit: 'pages',
         imagesUnit: 'images',
@@ -362,6 +477,7 @@
         toastKeepOne: 'Keep at least 1 page before saving.'
       },
       ja: {
+        docTitle: 'LocalPDF · 無料・無制限のブラウザ完結PDFツール',
         appTitle: 'LocalPDF · 無制限PDFツール',
         appSubtitle: '100%ブラウザ内処理・サーバー送信なし・回数制限なし',
         privacyBtn: 'プライバシー',
@@ -403,9 +519,36 @@
         feat2Desc: '登録や課金は不要。透かしなしのきれいなPDFを何度でも作成できます。',
         feat3Title: 'PC・スマホ対応',
         feat3Desc: 'アプリのインストールなしで、主要ブラウザからすぐに使えます。',
-        modalTitle: 'プライバシーとご利用案内',
-        modalBody: 'LocalPDFはアップロードされたPDFや画像をサーバーへ送信・保存しません。すべての処理はブラウザ上のJavaScript（pdf-lib）でローカル実行され、タブを閉じるとメモリから消去されます。',
+        guideTitle: 'LocalPDF の使い方',
+        g1Title: '1. 複数PDFを結合',
+        g1Desc: '資料や領収書PDFを追加し、▲/▼ボタンで順番を整えて1つのPDFにまとめます。',
+        g2Title: '2. ページ抽出・分割',
+        g2Desc: '1-3, 5のようにページ番号を指定して抽出したり、全ページを1枚ずつ分割保存できます。',
+        g3Title: '3. 回転・不要ページ削除',
+        g3Desc: '横向きにスキャンされたページを+90°ずつ回転し、不要なページを除外できます。',
+        g4Title: '4. 画像をPDFに変換',
+        g4Desc: 'JPG・PNG・WebP画像をA4縦横または元サイズでまとめてPDF化します。',
+        faqTitle: 'よくある質問（FAQ）',
+        q1: 'Q. 本当にサーバーへアップロードされませんか？',
+        a1: 'はい。すべての処理はブラウザ上のJavaScript（pdf-lib）でローカル実行されるため、機密文書も外部に送信されません。',
+        q2: 'Q. 利用回数やファイル数の制限はありますか？',
+        a2: 'いいえ。ログインや課金は不要で、透かしも入らず無制限にご利用いただけます。',
+        q3: 'Q. パスワード保護されたPDFも編集できますか？',
+        a3: '暗号化されたPDFはブラウザ側で解除できないため、事前にパスワードを解除したファイルをご利用ください。',
+        footerTag: '100% ブラウザ完結型 PDF ツール',
+        footAbout: 'サービス概要',
+        footPrivacy: 'プライバシーポリシー',
+        footTerms: '利用規約',
+        footContact: 'お問い合わせ',
         modalClose: '閉じる',
+        policyAboutTitle: 'LocalPDF について',
+        policyAboutBody: 'LocalPDFは、登録やソフトのインストールなしでブラウザ上から安全にPDFの結合・分割・回転・画像変換ができる無料Webツールです。',
+        policyPrivacyTitle: 'プライバシーポリシー',
+        policyPrivacyBody: '1. ファイル非収集：選択されたPDFや画像は端末内のメモリでのみ処理され、サーバーへ送信・保存されません。\n2. 広告とCookie：今後Google AdSense等の広告配信のためCookieが使用される場合があります。',
+        policyTermsTitle: '利用規約',
+        policyTermsBody: '本ツールは無料で提供されています。法令を遵守のうえご自身の責任にてご利用いただき、書き出し後のPDF内容をご確認ください。',
+        policyContactTitle: 'お問い合わせ',
+        policyContactBody: '不具合の報告やご要望は、GitHubリポジトリ（Icedcoffee-cat）のIssuesよりお知らせください。',
         filesUnit: '件',
         pagesUnit: 'ページ',
         imagesUnit: '枚',
@@ -419,6 +562,7 @@
         toastKeepOne: '保存するには最低1ページ以上残す必要があります。'
       },
       zh: {
+        docTitle: 'LocalPDF · 免費無限制瀏覽器本地 PDF 合併分割工具',
         appTitle: 'LocalPDF · 無限制本地 PDF 工具',
         appSubtitle: '100% 瀏覽器本地處理 · 免上傳伺服器 · 不限次數與大小',
         privacyBtn: '隱私說明',
@@ -460,9 +604,36 @@
         feat2Desc: '免註冊登入、免付費訂閱，隨時處理任意數量的 PDF 文件。',
         feat3Title: '跨裝置即開即用',
         feat3Desc: '無需安裝軟體，電腦與手機瀏覽器皆可順暢使用。',
-        modalTitle: '隱私保護與服務說明',
-        modalBody: 'LocalPDF 不會將您的 PDF 或圖片上傳至任何伺服器。所有操作均透過瀏覽器內的 JavaScript（pdf-lib）於本地即時運算，關閉分頁後即自動清除。',
+        guideTitle: 'LocalPDF 使用指南',
+        g1Title: '1. 合併多個 PDF',
+        g1Desc: '上傳多份檔案後用 ▲/▼ 按鈕調整順序，即可一鍵合併為單一 PDF。',
+        g2Title: '2. 擷取與分割頁數',
+        g2Desc: '輸入 1-3, 5 等頁碼範圍擷取特定頁面，或將每頁獨立匯出。',
+        g3Title: '3. 旋轉與刪除頁面',
+        g3Desc: '將掃描歪斜的頁面順時針旋轉 +90°，並排除空白或多餘頁面。',
+        g4Title: '4. 圖片轉換為 PDF',
+        g4Desc: '支援 JPG、PNG、WebP 圖片批次轉為 A4 直式、橫式或原圖比例 PDF。',
+        faqTitle: '常見問題 (FAQ)',
+        q1: 'Q. 檔案真的不會上傳到伺服器嗎？',
+        a1: '是的，所有運算皆在瀏覽器本地（JavaScript pdf-lib）完成，機密合約與證件影本絕不外傳。',
+        q2: 'Q. 每天有使用次數或浮水印限制嗎？',
+        a2: '完全免費且不限次數，亦不會加上任何浮水印。',
+        q3: 'Q. 有密碼保護的 PDF 可以編輯嗎？',
+        a3: '受密碼加密的 PDF 無法直接在瀏覽器解密，請先解除密碼後再進行編輯。',
+        footerTag: '100% 瀏覽器本地 PDF 工具',
+        footAbout: '關於我們',
+        footPrivacy: '隱私權政策',
+        footTerms: '使用條款',
+        footContact: '聯絡我們',
         modalClose: '確定',
+        policyAboutTitle: '關於 LocalPDF',
+        policyAboutBody: 'LocalPDF 是一款免安裝、重視隱私的免費網頁工具，讓您直接在瀏覽器內合併、分割、旋轉 PDF 與轉換圖片。',
+        policyPrivacyTitle: '隱私權政策',
+        policyPrivacyBody: '1. 不收集檔案：您選擇的所有 PDF 與圖片僅於本機瀏覽器記憶體處理，絕不上傳或儲存至任何伺服器。\n2. Cookie 與廣告：本網站未來可能使用 Google AdSense 等第三方廣告 Cookie，您可隨時於瀏覽器設定管理 Cookie。',
+        policyTermsTitle: '使用條款',
+        policyTermsBody: '本工具免費提供合法個人與商務文件處理之用，匯出後請自行確認文件內容完整無誤。',
+        policyContactTitle: '聯絡我們',
+        policyContactBody: '如有問題回報或功能建議，歡迎前往 GitHub 儲存庫（Icedcoffee-cat）的 Issues 頁面留言。',
         filesUnit: '個檔案',
         pagesUnit: '頁',
         imagesUnit: '張',
@@ -500,6 +671,19 @@
       showToast._timer = setTimeout(() => el.classList.add('hidden'), 3200);
     }
 
+    function openPolicyModal(kind) {
+      const map = {
+        about: ['policyAboutTitle', 'policyAboutBody'],
+        privacy: ['policyPrivacyTitle', 'policyPrivacyBody'],
+        terms: ['policyTermsTitle', 'policyTermsBody'],
+        contact: ['policyContactTitle', 'policyContactBody']
+      };
+      const pair = map[kind] || map.privacy;
+      $('modalHeading').textContent = t(pair[0]);
+      $('modalContent').textContent = t(pair[1]);
+      $('privacyModal').classList.remove('hidden');
+    }
+
     function downloadBytes(bytes, filename) {
       const blob = new Blob([bytes], { type: 'application/pdf' });
       const url = URL.createObjectURL(blob);
@@ -515,6 +699,7 @@
     function applyLanguage(lang) {
       currentLang = lang;
       document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang;
+      document['title'] = t('docTitle');
       $('appTitle').textContent = t('appTitle');
       $('appSubtitle').lastElementChild.textContent = t('appSubtitle');
       $('privacyBtn').textContent = t('privacyBtn');
@@ -554,7 +739,10 @@
       btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
     });
 
-    $('privacyBtn').addEventListener('click', () => $('privacyModal').classList.remove('hidden'));
+    $('privacyBtn').addEventListener('click', () => openPolicyModal('privacy'));
+    document.querySelectorAll('.policy-btn').forEach((btn) => {
+      btn.addEventListener('click', () => openPolicyModal(btn.dataset.policy));
+    });
     $('closeModalBtn').addEventListener('click', () => $('privacyModal').classList.add('hidden'));
     $('closeModalOkBtn').addEventListener('click', () => $('privacyModal').classList.add('hidden'));
 
@@ -937,4 +1125,40 @@
 
         for (const item of state.imgFiles) {
           const norm = await fileToNormalizedImage(item.file);
-          const embedded
+          const embedded = norm.kind === 'jpg'
+            ? await pdfDoc.embedJpg(norm.bytes)
+            : await pdfDoc.embedPng(norm.bytes);
+
+          const iw = embedded.width;
+          const ih = embedded.height;
+
+          let pw, ph;
+          if (sizeMode === 'a4p') { pw = 595.28; ph = 841.89; }
+          else if (sizeMode === 'a4l') { pw = 841.89; ph = 595.28; }
+          else { pw = iw + margin * 2; ph = ih + margin * 2; }
+
+          const page = pdfDoc.addPage([pw, ph]);
+          const availW = Math.max(10, pw - margin * 2);
+          const availH = Math.max(10, ph - margin * 2);
+          const scale = Math.min(availW / iw, availH / ih);
+          const drawW = iw * scale;
+          const drawH = ih * scale;
+          page.drawImage(embedded, {
+            x: (pw - drawW) / 2,
+            y: (ph - drawH) / 2,
+            width: drawW,
+            height: drawH
+          });
+        }
+        downloadBytes(await pdfDoc['save'](), 'images_to_pdf.pdf');
+        showToast(t('toastDone'));
+      } catch (err) {
+        showToast(t('toastErr'), true);
+      }
+    });
+
+    if (window.lucide) lucide.createIcons();
+    applyLanguage('ko');
+  </script>
+</body>
+</html>
